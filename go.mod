@@ -12,7 +12,7 @@ require (
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.4
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.35.0
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	golang.org/x/text v0.45.0
 	google.golang.org/genproto/googleapis/api v0.0.0-20261214173527-5f09e1c32006
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006
